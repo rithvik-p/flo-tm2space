@@ -1,0 +1,5 @@
+*.ckpt
+*.pth
+data/*.tif
+__pycache__/
+.env

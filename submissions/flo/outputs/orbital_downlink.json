@@ -1,0 +1,167 @@
+{
+    "mission": "MOI-1",
+    "alerts": [
+        {
+            "target": "Ghana_103272_S1Hand.tif",
+            "lat": 9.45171,
+            "lon": -1.12685,
+            "triage_confidence": 0.8375,
+            "damage_area_sqm": 3111200.0,
+            "severity": "HIGH",
+            "affected_pop": 268
+        },
+        {
+            "target": "Ghana_1033830_S1Hand.tif",
+            "lat": 9.17575,
+            "lon": -1.21883,
+            "triage_confidence": 0.9395,
+            "damage_area_sqm": 603700.0,
+            "severity": "HIGH",
+            "affected_pop": 11
+        },
+        {
+            "target": "Ghana_1089161_S1Hand.tif",
+            "lat": 10.73954,
+            "lon": -1.26483,
+            "triage_confidence": 0.6327,
+            "damage_area_sqm": 8247800.0,
+            "severity": "HIGH",
+            "affected_pop": 1227
+        },
+        {
+            "target": "Ghana_132163_S1Hand.tif",
+            "lat": 9.35973,
+            "lon": -0.85088,
+            "triage_confidence": 0.5523,
+            "damage_area_sqm": 2910900.0,
+            "severity": "HIGH",
+            "affected_pop": 2241
+        },
+        {
+            "target": "Ghana_141910_S1Hand.tif",
+            "lat": 10.3256,
+            "lon": -1.08085,
+            "triage_confidence": 0.9774,
+            "damage_area_sqm": 47300.0,
+            "severity": "LOW",
+            "affected_pop": 4
+        },
+        {
+            "target": "Ghana_247288_S1Hand.tif",
+            "lat": 9.5437,
+            "lon": -1.35682,
+            "triage_confidence": 0.9598,
+            "damage_area_sqm": 348100.0,
+            "severity": "HIGH",
+            "affected_pop": 14
+        },
+        {
+            "target": "Ghana_277_S1Hand.tif",
+            "lat": 9.45171,
+            "lon": -1.35682,
+            "triage_confidence": 0.973,
+            "damage_area_sqm": 29600.0,
+            "severity": "LOW",
+            "affected_pop": 0
+        },
+        {
+            "target": "Ghana_308249_S1Hand.tif",
+            "lat": 10.46358,
+            "lon": -0.94287,
+            "triage_confidence": 0.7225,
+            "damage_area_sqm": 9860400.0,
+            "severity": "HIGH",
+            "affected_pop": 470
+        },
+        {
+            "target": "Ghana_319168_S1Hand.tif",
+            "lat": 9.72768,
+            "lon": -0.80489,
+            "triage_confidence": 0.8601,
+            "damage_area_sqm": 1908500.0,
+            "severity": "HIGH",
+            "affected_pop": 234
+        },
+        {
+            "target": "Ghana_359826_S1Hand.tif",
+            "lat": 10.55556,
+            "lon": -1.4488,
+            "triage_confidence": 0.5766,
+            "damage_area_sqm": 6381800.0,
+            "severity": "HIGH",
+            "affected_pop": 171
+        },
+        {
+            "target": "Ghana_362274_S1Hand.tif",
+            "lat": 10.2796,
+            "lon": -1.08085,
+            "triage_confidence": 0.8041,
+            "damage_area_sqm": 6605100.0,
+            "severity": "HIGH",
+            "affected_pop": 294
+        },
+        {
+            "target": "Ghana_406026_S1Hand.tif",
+            "lat": 10.60156,
+            "lon": -1.26483,
+            "triage_confidence": 0.8707,
+            "damage_area_sqm": 1799800.0,
+            "severity": "HIGH",
+            "affected_pop": 130
+        },
+        {
+            "target": "Ghana_597288_S1Hand.tif",
+            "lat": 10.55556,
+            "lon": -1.4948,
+            "triage_confidence": 0.9576,
+            "damage_area_sqm": 1269100.0,
+            "severity": "HIGH",
+            "affected_pop": 40
+        },
+        {
+            "target": "Ghana_866994_S1Hand.tif",
+            "lat": 8.30187,
+            "lon": -0.7129,
+            "triage_confidence": 0.9018,
+            "damage_area_sqm": 11795300.0,
+            "severity": "HIGH",
+            "affected_pop": 33
+        },
+        {
+            "target": "Ghana_868803_S1Hand.tif",
+            "lat": 10.00364,
+            "lon": -0.98887,
+            "triage_confidence": 0.9718,
+            "damage_area_sqm": 114100.0,
+            "severity": "HIGH",
+            "affected_pop": 5
+        },
+        {
+            "target": "Ghana_887131_S1Hand.tif",
+            "lat": 10.14162,
+            "lon": -1.4488,
+            "triage_confidence": 0.7152,
+            "damage_area_sqm": 5102200.0,
+            "severity": "HIGH",
+            "affected_pop": 60
+        },
+        {
+            "target": "Ghana_895194_S1Hand.tif",
+            "lat": 9.17575,
+            "lon": -1.17284,
+            "triage_confidence": 0.7109,
+            "damage_area_sqm": 15313600.0,
+            "severity": "HIGH",
+            "affected_pop": 300
+        },
+        {
+            "target": "Ghana_97516_S1Hand.tif",
+            "lat": 10.78553,
+            "lon": -0.66691,
+            "triage_confidence": 0.5559,
+            "damage_area_sqm": 4538200.0,
+            "severity": "HIGH",
+            "affected_pop": 529
+        }
+    ]
+}

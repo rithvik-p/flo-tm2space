@@ -1,0 +1,8 @@
+terratorch>=1.2.4
+torch
+torchvision
+rasterio
+numpy
+timm
+lightning
+albumentations
